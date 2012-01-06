@@ -1,5 +1,6 @@
 To support multiple connection on the same app, you can utilize the dynamic setup feature of omniauth.
 In the initializers/omniauth.rb add LDAP configuration as following:
+
 > provider :ldap, :setup => lambda {|env|
 > env['omniauth.strategy'].options[:host] = env['rack.session'][:host]
 > env['omniauth.strategy'].options[:port] = env['rack.session'][:port]
